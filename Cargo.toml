@@ -1,0 +1,14 @@
+[package]
+name = "gpui-table"
+version = "0.1.0"
+edition = "2024"
+default-run = "gpui-table"
+author = "Guy Tsitsiashvili"
+
+[[bin]]
+name = "gpui-table"
+path = "src/main.rs"
+
+
+[dependencies]
+gpui = "0.2.2"
